@@ -17,7 +17,7 @@
 类别 技术/框架 版本 用途 前端 Vue 3 3.5.24 前端框架 前端 Vite 7.2.4 构建工具 前端 Axios 1.13.2 HTTP客户端 后端 Python 3.12.0 后端语言 后端 FastAPI - Web框架 后端 ChromaDB - 向量数据库 后端 Sentence-Transformers - 本地embedding模型 后端 OpenAI API - 可选的embedding API 后端 PyPDF2 - PDF文档处理 后端 Markdown - Markdown文档处理
 
 ### 2.2 系统架构图
-![Uploading image.png…]()
+<img width="1020" height="1473" alt="rag-llm架构" src="https://github.com/user-attachments/assets/937e296a-8805-44bb-a078-dbe70923dbbf" />
 
 ### 2.3 核心模块
 模块 职责 文件位置 说明 文档上传模块 处理文件上传和存储 frontend/components/UploadComponent.vue 支持拖拽上传和点击上传 文档管理模块 管理已上传的文档 frontend/components/DocumentList.vue 显示文档列表，支持删除操作 知识库构建模块 构建和管理知识库 frontend/components/KnowledgeBaseBuilder.vue 支持增量构建和本地/API embedding选择 智能问答模块 基于知识库进行问答 frontend/components/QnAInterface.vue 类似ChatGPT的交互界面，支持消息历史和打字效果 后端API模块 提供RESTful API backend/main.py 处理前端请求，调用核心功能模块 知识库加载模块 加载和处理文档 src/kb/loader.py 解析文档，生成embedding，存储到向量数据库 问答处理模块 处理问答请求 src/kb/qa.py 生成问题embedding，搜索相关文档，构建提示词，生成回答
